@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog của Minh Thiện</title>
+  <meta name="description" content="Những bài viết mới nhất của Minh Thiện về phát triển web, storytelling và sự nghiệp tự do.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="blog-page">
+  <header class="site-header site-header--compact" id="top">
+    <nav class="nav" aria-label="Chuyển hướng chính">
+      <a class="logo" href="index.html">Minh Thiện</a>
+      <button class="nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation">
+        <span class="nav__toggle-bar"></span>
+        <span class="sr-only">Mở điều hướng</span>
+      </button>
+      <ul class="nav__links" id="primary-navigation">
+        <li><a href="index.html#about">Giới thiệu</a></li>
+        <li><a href="index.html#projects">Dự án</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="index.html#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <div class="blog-hero">
+      <div class="blog-hero__content">
+        <h1>Tập trung vào người dùng</h1>
+        <p>Những câu chuyện về công nghệ, sản phẩm và phong cách sống sáng tạo được cập nhật mỗi tuần.</p>
+        <div class="tag-list" role="list">
+          <button class="tag" type="button">Thiết kế sản phẩm</button>
+          <button class="tag" type="button">Kỹ thuật</button>
+          <button class="tag" type="button">Sự nghiệp</button>
+          <button class="tag" type="button">Làm việc tự do</button>
+        </div>
+      </div>
+      <div class="blog-hero__media">
+        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cuốn tập chìm màu và laptop trên bàn gỗ">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--tight blog-listing" aria-label="Danh sách bài viết">
+      <article class="blog-listing__item">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Người đang viết nhật ký trên bàn">
+        <div class="blog-listing__body">
+          <p class="blog-card__meta">28.09.2025 • Thiết kế sản phẩm</p>
+          <h2><a href="posts/nhin-thau-nguoi-dung.html">Nhìn thấu người dùng qua hành trình customer journey</a></h2>
+          <p>Customer journey map không chỉ là một tấm poster xinh đẹp. Tôi chia sẻ cách biến nó thành kim chỉ nam cho mọi quyết định sản phẩm.</p>
+          <a class="link" href="posts/nhin-thau-nguoi-dung.html">Đọc tiếp</a>
+        </div>
+      </article>
+      <article class="blog-listing__item">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Lập trình viên đang xem code trên màn hình lớn">
+        <div class="blog-listing__body">
+          <p class="blog-card__meta">14.09.2025 • Kĩ thuật</p>
+          <h2><a href="posts/clean-code-2025.html">Clean code 2025: ơn cả chuyện format</a></h2>
+          <p>Từ modular hóa tới automation, tôi đúc kết 7 thói quen giúp team giữ chất lượng sản phẩm ở mức cao.</p>
+          <a class="link" href="posts/clean-code-2025.html">Đọc tiếp</a>
+        </div>
+      </article>
+      <article class="blog-listing__item">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cảnh hoàng hôn trên thành phố hiện đại">
+        <div class="blog-listing__body">
+          <p class="blog-card__meta">02.09.2025 • Sự nghiệp</p>
+          <h2><a href="posts/song-song-tu-do.html">Sống sót &amp; tự do trong thời đại làm việc từ xa</a></h2>
+          <p>Lộ trình 6 bước để không lạc lõng khi làm việc từ xa toàn thời gian, từ xây dựng kỷ luật tự thân đến việc chăm sóc bản thân.</p>
+          <a class="link" href="posts/song-song-tu-do.html">Đọc tiếp</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section newsletter" aria-labelledby="newsletter-heading">
+      <div class="newsletter__inner">
+        <div>
+          <h2 id="newsletter-heading">Đăng ký nhận bản tin mới</h2>
+          <p>Nhận newsletter mới thứ Hai với những câu chuyện hữu ích và tip thực chiến.</p>
+        </div>
+        <form class="newsletter__form" action="#" method="post">
+          <label class="sr-only" for="newsletter-email">Email</label>
+          <input type="email" id="newsletter-email" name="email" placeholder="ban@example.com" required>
+          <button type="submit" class="btn btn--secondary">Đăng ký</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Minh Thiện. Theo dõi tôi trên <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> &amp; <a href="https://www.behance.net" target="_blank" rel="noopener">Behance</a>.</p>
+    <a href="#top" class="link">Lên đầu trang</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

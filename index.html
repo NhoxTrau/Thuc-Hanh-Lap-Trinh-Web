@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Minh Thiện</title>
+  <meta name="description" content="Portfolio và blog của Minh Thiện: những phát triển web và những sáng tạo nội dung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Chuyển hướng chính">
+      <a class="logo" href="#top">Minh Thiện</a>
+      <button class="nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation">
+        <span class="nav__toggle-bar"></span>
+        <span class="sr-only">Mở điều hướng</span>
+      </button>
+      <ul class="nav__links" id="primary-navigation">
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Xin chào, tôi là Thiện 👋</p>
+        <h1>Nhà phát triển web &amp; người kể chuyện kỹ thuật số</h1>
+        <p>Tôi xây dựng trải nghiệm web mượt mà, kể những câu chuyện giàu cảm hứng về công nghệ và giúp thương hiệu bắt phả trên môi trường số.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">Xem dự án tiêu biểu</a>
+          <a class="btn btn--ghost" href="blog.html">Đọc blog</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Bàn làm việc sáng tạo với laptop và sổ tay">
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section about" id="about">
+      <div class="section__intro">
+        <h2>Về tôi</h2>
+        <p>Kết hợp giữa tư duy thiết kế và kỹ thuật, tôi tạo ra những sản phẩm có chiều sâu, đặt trải nghiệm người dùng lên hàng đầu.</p>
+      </div>
+      <div class="about__grid">
+        <article class="about__card">
+          <h3>Lập trình front-end</h3>
+          <p>Chuyên về React, TypeScript, Tailwind CSS và các công nghệ hiện đại giúp xây dựng giao diện linh hoạt, tối ưu hiệu năng.</p>
+        </article>
+        <article class="about__card">
+          <h3>Thiết kế trải nghiệm</h3>
+          <p>Tôi yêu thích nghiên cứu hành vi, tạo wireframe, prototype và hợp tác với nhóm thiết kế để đưa ra giải pháp toàn diện.</p>
+        </article>
+        <article class="about__card">
+          <h3>Viết &amp; chia sẻ kiến thức</h3>
+          <p>Tác giả của blog "Code kể chuyện" với hàng chục bài viết về công nghệ, tư duy sản phẩm và câu chuyện nghề nghiệp.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section__intro">
+        <h2>Dự án nổi bật</h2>
+        <p>Một vài dự án gần đây thể hiện sự kết hợp giữa code sạch, storytelling và trải nghiệm tinh tế.</p>
+      </div>
+      <div class="card-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Giao diện dashboard hiện thị số liệu">
+          <div class="project-card__body">
+            <h3>InsightFlow Analytics</h3>
+            <p>Nền tảng phân tích dữ liệu realtime cho startup fintech, tối ưu UI/UX và giảm 45% thời gian ra quyết định.</p>
+            <a href="#" class="link">Xem case study</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Giao diện website kể chuyện bằng hình">
+          <div class="project-card__body">
+            <h3>StoryTrail</h3>
+            <p>Trang web kể chuyện tương tác cho dự án du lịch cộng đồng, tăng 3 lần lượng đặt tour chỉ sau 2 tháng.</p>
+            <a href="#" class="link">Khám phá câu chuyện</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Ứng dụng di động với giao diện sáng tạo">
+          <div class="project-card__body">
+            <h3>Mindful Minutes</h3>
+            <p>Ứng dụng thiền với gamification nhẹ nhàng, được Apple vinh danh trên App Store Việt Nam năm 2024.</p>
+            <a href="#" class="link">Xem giao diện</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section blog" id="blog">
+      <div class="section__intro">
+        <h2>Bài viết mới</h2>
+        <p>Tổng hợp những suy ngẫm, bài học và kinh nghiệm từ hành trình làm sản phẩm của tôi.</p>
+      </div>
+      <div class="card-grid">
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Người đang viết nhật ký trên bàn gỗ">
+          <div class="blog-card__body">
+            <p class="blog-card__meta">28.09.2025 - Thiết kế sản phẩm</p>
+            <h3><a href="posts/nhin-thau-nguoi-dung.html">Nhìn thấu người dùng qua hành trình customer journey</a></h3>
+            <p>Làm sao để tiến gần hơn với insight thật sự? Tôi chia sẻ bộ câu hỏi và template giúp nhóm sản phẩm ra quyết định nhanh.</p>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Lập trình viên đang xem code trên màn hình lớn">
+          <div class="blog-card__body">
+            <p class="blog-card__meta">14.09.2025 - Kỹ thuật</p>
+            <h3><a href="posts/clean-code-2025.html">Clean code 2025: ơn cả chuyện format</a></h3>
+            <p>Những nguyên tắc tôi áp dụng để giữ codebase tinh gọn, dễ mở rộng khi làm việc với team phân tán nhiều miền giờ.</p>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cảnh hoàng hôn trên thành phố hiện đại">
+          <div class="blog-card__body">
+            <p class="blog-card__meta">02.09.2025 - Sự nghiệp</p>
+            <h3><a href="posts/song-song-tu-do.html">Sống sót &amp; tự do trong thời đại làm việc từ xa</a></h3>
+            <p>Từ một người thích văn phòng, tôi đã thiết kế lại cuộc sống remote ra sao để luôn giữ năng lượng và sự kết nối.</p>
+          </div>
+        </article>
+      </div>
+      <div class="blog__cta">
+        <a class="btn btn--secondary" href="blog.html">Xem tất cả bài viết</a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section__intro">
+        <h2>Kết nối cùng tôi</h2>
+        <p>Hãy kể tôi nghe về ý tưởng của bạn. Tôi sẽ phản hồi trong 24 giờ.</p>
+      </div>
+      <div class="contact__grid">
+        <form class="contact__form" action="#" method="post">
+          <label for="name">Họ và tên</label>
+          <input type="text" id="name" name="name" placeholder="Nguyễn Văn A" required>
+        
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="ban@example.com" required>
+
+          <label for="phone">Phone</label>
+          <input type="phone" id="phone" name="phone" placeholder="0123456789" required>
+
+          <label for="message">Lời nhắn</label>
+          <textarea id="message" name="message" rows="5" placeholder="Mình muốn hợp tác dự án..." required></textarea>
+
+          <button type="submit" class="btn btn--primary">Gửi lời nhắn</button>
+        </form>
+        <div class="contact__info">
+          <h3>Chương trình trong tháng 10</h3>
+          <ul>
+            <li>Workshop: Phương pháp thiết kế một website đẹp mắt</li>
+            <li>Workshop storytelling: Nhận nhóm từ 5 người</li>
+            <li>Mentor 1-1: Thứ 4 và Thứ 7 hàng tuần</li>
+          </ul>
+          <div class="contact__links">
+            <a href="mailto:thienpham5301@example.com">thienpham5301@example.com</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.behance.net" target="_blank" rel="noopener">Behance</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Minh Thiện. Thiết kế &amp; phát triển với sự tận tâm.</p>
+    <a href="#top" class="link">Lên đầu trang</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
